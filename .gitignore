@@ -1,0 +1,38 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Build / dist
+dist/
+build/
+
+# Local outputs
+backups/
+audit_log.txt
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Reports exported locally
+*.docx
+*.pdf
+*.html
+
+# Node stuff (if any)
+node_modules/
+
+# Python tooling
+*.egg-info/

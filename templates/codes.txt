@@ -1,0 +1,11 @@
+python app.py
+
+
+python app.py --year 2025
+
+
+python app.py --through 2025-09
+
+
+python app.py --year 2025 --through 2025-09
+
